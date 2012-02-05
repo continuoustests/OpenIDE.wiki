@@ -11,8 +11,7 @@ Opens the type file explorer window.
 **Window features**
 Search for words contained by the file name or path.
 
-_In the tree view list_
-
+_In the tree view list_<br>
 > <table>
 <tr><td>Ctrl-Up</td><td>Lists the parent directory of the selected item</td></tr>
 <tr><td>Ctrl-f</td><td>Search</td></tr>
