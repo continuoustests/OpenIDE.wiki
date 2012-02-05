@@ -13,6 +13,6 @@ Search for words contained by the file name or path.
 
 _In the tree view list_
 
-> Ctrl-Up => Lists the parent directory of the selected item<br>
-> Ctrl-f => Search<br>
-> Enter => Go to file
+> Ctrl-Up   => Lists the parent directory of the selected item<br>
+> Ctrl-f    => Search<br>
+> Enter     => Go to file
