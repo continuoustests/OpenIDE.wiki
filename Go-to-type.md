@@ -4,7 +4,7 @@ Opens the type search window.
 
 > oi gototype
 
-**Alternative route**
+**Alternative**
 
 > Use the current editor plugin's feature for opening the type search window.
 
