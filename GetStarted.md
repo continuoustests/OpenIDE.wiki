@@ -4,5 +4,5 @@
 1. Clone this git repository to your computer
 2. If on Windows run deploy.bat else run deploy.sh on project root
 3. Copy the contents of the ReleaseBinaries folder to wherever you want OpenIDE placed
-4. Add the path to where OpenIDE was copied to $PATH environment variable
+4. Add the path to where OpenIDE was copied to the $PATH environment variable
 5. Go to a terminal window and write the command "oi" to see a list of available commands
