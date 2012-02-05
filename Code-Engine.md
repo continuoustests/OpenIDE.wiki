@@ -8,4 +8,8 @@ The Code Engine is a background service that keeps track of code information. It
 
 2 [[Default language]]
 
-> Language to use as the [[default language]] plugin
+> Language to use as the [[default language]] plugin. Use the plugin name or an empty string.
+
+3 [[Supported languages]]
+
+> A comma list of [[language plugins]] to use
