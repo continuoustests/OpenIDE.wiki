@@ -10,7 +10,7 @@
 ### Setup wanted editors
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
-** Editor **
+**Editors**
 * [[vim]]
 * [[Configured editor]]
 
