@@ -1,1 +1,1 @@
-Welcome to the OpenIDENet wiki!
+The OpenIDE philosophy
