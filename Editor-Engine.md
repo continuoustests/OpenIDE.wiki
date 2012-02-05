@@ -4,9 +4,12 @@ The Editor Engine is a service that handles integrating with various text editor
 Every running editor will write a connection file to $TempDir/EditorEngine/[pid].pid where [pid] is the applications process id. The first line of the file is the engines [[key path]] while the second line contains the port used by the editor.
 
 ### Editor plugins
-For an editor to be supported it needs a plugin written for it. Every plugin has to conform to the [IEditor](https://github.com/continuoustests/EditorEngine/blob/master/src/EditorEngine.Core/Editors/IEditor.cs) interface in EditorEngine.Core. To write an editor plugin create a new .Net class library project under src/Plugins. Reference EditorEngine.Core and create a class that implements IEditor. When done make sure that deploy.bat and deploy.sh copies the plugin assembly to ReleaseBinaries/plugins. When asked to initialize an editor the editor engine scans through the plugins directory for an assembly with the same name as passed with the "editor [pluginname]" command.
+For an editor to be supported it needs a plugin written for it. Every plugin has to conform to the [IEditor](https://github.com/continuoustests/EditorEngine/blob/master/src/EditorEngine.Core/Editors/IEditor.cs) interface in EditorEngine.Core. To write an editor plugin create a new .Net class library project under src/Plugins. Reference EditorEngine.Core and create a class that implements IEditor. When done make sure that deploy.bat and deploy.sh copies the plugin assembly to ReleaseBinaries/plugins. When asked to initialize an editor the editor engine scans through the plugins directory for an assembly with the same name as passed with the "editor [plugin_name]" command.
 
 ### Initializing editor
+The first command sent to the editor engine should be the "editor [plugin_name]" command. This command will start the editor passed to it. Until this command is sent the editor engine is in an idle state. After the editor is initialized the engine will stay alive for as long as the editor is running.
+
+### Testing the engine
 
 ### Editor messages
 
