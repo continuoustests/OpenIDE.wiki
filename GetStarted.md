@@ -11,6 +11,7 @@
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
 **Editors**
+
 * [[vim]]
 * [[Configured editor]]
 
