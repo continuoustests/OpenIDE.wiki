@@ -10,7 +10,6 @@ For an editor to be supported it needs a plugin written for it. Every plugin has
 The first command sent to the editor engine should be the "editor [plugin_name]" command. This command will start the editor passed to it. Until this command is sent the editor engine is in an idle state. After the editor is initialized the engine will stay alive for as long as the editor is running.
 
 ### Testing the engine
+To more easily being able to test the editor engine there is a console application called EditorClient. After running deploy start the engine by running ./EditorEngine.exe [key_path]. Wen the engine is running open a new terminal window and cd into the key path. From that path have the EditorClient send a command to the running engine. First launch the editor "[path_to_editor_client]/EditorClient.exe editor [plugin_name]. After that fire off any command you want throgh the EditorClient in the same way.
 
 ### Editor messages
-
-
