@@ -1,5 +1,8 @@
 # Getting started
 
+### Prerequisites
+As OpenIDE is built on Microsofts .Net platform  you need to have either Microsoft .Net or [Xamarin's Mono runtime](http://www.mono-project.com) installed.
+
 ### Installation
 1. Clone this git repository to your computer
 2. If on Windows run deploy.bat else run deploy.sh on project root
