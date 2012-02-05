@@ -20,3 +20,6 @@ The configurable editor can be set up to work with any editor. It will give you 
 3. editor/goto is the command for navigating to a line \ column in a spesific file<br>
 4. editor/setfocus is the command for setting focus to the application. (On windows the oi set-to-foreground command can be taken advantage of<br>
 To launch editor run "oi editor configured"
+
+### When launching editor
+Some of the commands available in oi can be executed without the editor running but many rely on the editor engine and the code engine running. When running "oi editor [plugin]" it launches the application with the key path of where you executed the statement. It will launch the editor engine and the code engine using the same key path. When executing a command oi will always look backwards down the directory tree to find the first active key path to find which editor engine and code engine to use. Together with launching the editor engine and code engine it also run's the general initialize file and the initialize file for each supported language.
