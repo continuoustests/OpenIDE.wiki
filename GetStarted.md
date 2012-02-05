@@ -22,5 +22,4 @@ Some of the commands available in oi can be executed without the editor running 
 ### Basic commands
 After you have the editor running there is a few basic commands that is handy to know about. 
 
-**Go to type**<br>
-If you want to open the type search window type the command "oi gototype" within the [[key path]] tree or use the current editor plugin's feature for opening the type search window. 
+[[Go to type]]<br>
