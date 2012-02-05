@@ -2,10 +2,10 @@ The Code Engine is a background service that keeps track of code information. It
 
 ### Start up parameters
 
-1# [[Key path]]
+1 [[Key path]]
 
 > [[Key path]] for the Code Engine.
 
-2# [[Default language]]
+2 [[Default language]]
 
 > Language to use as the [[default language]] plugin
