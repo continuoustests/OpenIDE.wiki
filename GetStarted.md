@@ -10,8 +10,7 @@
 ### Setup wanted editors
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
-**Configuring vim**<br>
-In the EditorEngine plugins directory you will find vim.dll and the vim.executable and vim.parameters configuration files. You can either add the path to your gvim executable to the $PATH environment variable or configure vim.executable to point to gvim. To launch the editor run "oi editor vim".
+[[vim]]
 
 **Configuring configurable editor**<br>
 The configurable editor can be set up to work with any editor. It will give you limited integration options but supports go to file and set focus. To set up a specific editor edit the configured.editor file as follows:<br>
