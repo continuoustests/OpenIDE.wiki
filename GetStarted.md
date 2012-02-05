@@ -13,8 +13,6 @@ As OpenIDE is built on Microsofts .Net platform  you need to have either Microso
 ### Editors
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
-**Editors**
-
 * [[vim]]
 * [[Configured editor]]
 
