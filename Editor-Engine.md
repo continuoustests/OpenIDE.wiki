@@ -13,3 +13,14 @@ The first command sent to the editor engine should be the "editor [plugin_name]"
 To more easily being able to test the editor engine there is a console application called EditorClient. After running deploy start the engine by running ./EditorEngine.exe [key_path]. Wen the engine is running open a new terminal window and cd into the key path. From that path have the EditorClient send a command to the running engine. First launch the editor "[path_to_editor_client]/EditorClient.exe editor [plugin_name]. After that fire off any command you want throgh the EditorClient in the same way.
 
 ### Editor messages
+editor
+
+> Initializes editor. The command format is editor editor_name. To launch vim pass "editor vim".
+
+goto
+
+> Opens a file on a spesific position. The command format is goto file|line|column. Opening class1.cs at line 10 column 23 would be "goto /path/to/class1.cs|10|23".
+
+setfocus
+
+> Sets the initialized editor as the active window.
