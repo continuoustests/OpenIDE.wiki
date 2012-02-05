@@ -36,3 +36,11 @@ insert
 remove
 
 > Removes text from a file. If supported by the editor the editor will handle it. If not it will modify the file on disk. The command format is remove target_file|start_line|start_column end_line|end_column. To remove text from file1.cs from line 10 column 23 to line 13 column 15 the command would be "remove /path/to/file1.cs|10|23 13|15".
+
+replace
+
+> Replaces text in a file. If supported by the editor the editor will handle it. If not it will modify the file on disk. The command format is replace file_containing_text file_to_replace_into|line_start|column_start line_end|column_end. As you can see this is just a combination of the insert and remove command.
+
+refactor
+
+> Performs a set of insert, remove and replace comands. For each command if supported by the editor the editor will handle it. If not it will modify the file on disk. The command format is refactor file_with_list_of_commands. The file with list of commands contains one line pr. command.
