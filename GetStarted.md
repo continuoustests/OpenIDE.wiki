@@ -10,6 +10,11 @@ As OpenIDE is built on Microsofts .Net platform  you need to have either Microso
 4. Add the path to where OpenIDE was copied to the $PATH environment variable
 5. Go to a terminal window and write the command "oi" to see a list of available commands
 
+### Language plugins
+To support a programming language OpenIDE needs a [[plugin|Language plugins]] for that language. Language plugins are located under the Languages folder in OpenIDE's root folder. Below is a list of supported languages:
+
+* [[C#]]
+
 ### Editors
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
