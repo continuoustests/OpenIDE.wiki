@@ -20,3 +20,22 @@ When the code engine starts up it will fire up the tcp server to handle incoming
 
 ### Locating a running Code Engine
 Every running code engine will write a connection file to $TempDir/OpenIDE.CodeEngine/[pid].pid where [pid] is the applications process id. The first line of the file is the engines [[key path]] while the second line contains the port used by the code engine.
+
+### Code Engine commands
+After locating and connecting to code engine you can start sending commands to and query it. All commands are also available through oi.
+
+gototype
+
+> Open the type search window
+
+explore
+
+> Open the file explorer window
+
+get-projects [query]
+
+> Retrieves projects based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=MyProj*. Supported properties: file. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-projects file=/path/to/MyFile.cs". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr project".
+
+get-files [query]
+
+> Retrieves files based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=*.cs. Supported properties: project,file. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-files file=/path/to/MyFile.cs". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr file".
