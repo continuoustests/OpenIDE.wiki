@@ -1,4 +1,4 @@
-The OpenIDE philosophy
+[The OpenIDE philosophy](wiki/Philosophy)
 
 [bleh](wiki/Philosophy)
 
