@@ -24,3 +24,11 @@ goto
 setfocus
 
 > Sets the initialized editor as the active window.
+
+get-dirty-files
+
+> Retrieves opened unsaved files from the editor.
+
+insert
+
+> Inserts text into a file. If supported by the editor the editor will handle it. If not it will replace on disk. The command format is insert file_containing_text file_to_insert_into|line|column. If file content.txt contains the text you want inserted into targetfile.cs at line 10 column 23 the command would be "insert /path/to/content.txt /path/to/targetfile.cs|10|23".
