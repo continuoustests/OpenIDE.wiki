@@ -3,7 +3,7 @@ OpenIDE is a lightweight cross platform development IDE. It aims to provide basi
 >[[Editor Engine]]<br>
 |....|<br>
 oi -| -- [[Language Plugins]]<br>
-|....|<br>
+|....|....|<br>
 [[Code Engine]]
               
 
