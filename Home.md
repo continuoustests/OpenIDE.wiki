@@ -6,7 +6,7 @@ oi ...| -> [[Language Plugins]]<br>
 .|.....|........|<br>
 [[Code Engine]]
               
-### Table of contents
+### Documentation
 
 [The OpenIDE philosophy](wiki/Philosophy)
 
