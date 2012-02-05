@@ -6,3 +6,5 @@
 3. Copy the contents of the ReleaseBinaries folder to wherever you want OpenIDE placed (needs write access)
 4. Add the path to where OpenIDE was copied to the $PATH environment variable
 5. Go to a terminal window and write the command "oi" to see a list of available commands
+
+### Setup wanted editors
