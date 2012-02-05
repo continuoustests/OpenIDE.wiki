@@ -1,10 +1,10 @@
 Opens the type search window.
 
-**Command**<br>
+**Command**
 
 > oi gototype
 
-**Alternative route**<br>
+**Alternative route**
 
 > Use the current editor plugin's feature for opening the type search window.
 
