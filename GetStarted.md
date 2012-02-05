@@ -10,7 +10,7 @@ As OpenIDE is built on Microsofts .Net platform  you need to have either Microso
 4. Add the path to where OpenIDE was copied to the $PATH environment variable
 5. Go to a terminal window and write the command "oi" to see a list of available commands
 
-### Setup wanted editors
+### Editors
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
 **Editors**
