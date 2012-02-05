@@ -10,8 +10,8 @@
 ### Setup wanted editors
 OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
 
-    [[vim]]
-    [[Configured editor]]
+- [[vim]]
+- [[Configured editor]]
 
 ### When launching editor
 Some of the commands available in oi can be executed without the editor running but many rely on the editor engine and the code engine running. When running "oi editor [plugin]" it launches the application with the key path of where you executed the statement. It will launch the editor engine and the code engine using the same key path. When executing a command oi will always look backwards down the directory tree to find the first active key path to find which editor engine and code engine to use. Together with launching the editor engine and code engine it also run's the general [[initialize]] file and the [[initialize]] file for each supported language.
