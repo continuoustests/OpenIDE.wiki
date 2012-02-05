@@ -3,6 +3,6 @@ The configurable editor can be set up to work with any editor. It will give you 
 * editor/launch is the command line for launching the editor
 * editor/alive is the command to launch to look for running process. Look for is text to search for
 * editor/goto is the command for navigating to a line \ column in a spesific file
-* editor/setfocus is the command for setting focus to the application. (On windows the oi set-to-foreground command can be taken advantage of
+* editor/setfocus is the command for setting focus to the application. (On windows the oi set-to-foreground command command)
 
 To launch editor run "oi editor configured"
