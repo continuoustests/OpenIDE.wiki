@@ -7,10 +7,10 @@ As developers we love tools. Tools improve our productivity. Or do they? As a gr
 Some tools are very easy to get started with. Meaning as soon as you go into the tool you can easily understand exactly where to click and what relates to what else. This requires that the tool is "in your face" with all it's features. It needs to be optimized for exploring to discover features. This is the perfect approach for tools you rarely use. You do not want to sit down and learn such tools. Instead when you use them you want it to be easy to explore your way into how to use them.
 OpenIDE is a tool optimized for daily use. With these kind of tools the "stay out of my way" approach works a lot better. They will take some time to grasp but when experienced with them they will increase productivity. You will be in control of the tool and not the other way around. Just look at tools like Emacs, vim and git. A first time vim user won't even be able to figure out how to exit the application. As soon as anyone learns the tool productivity increases drastically. The features are there but you need to know where they are to use them. In this way you can have the tool bend at your will and every feature will be no more than a click away.
 
-### Scriptable
+### Quickly extendable
 Developers creates small tools on a daily basis to help solve everyday problems. Some of those tools represents special needs for managing code. A development environment needs to be easily scriptable so that the developer can throw together small scripts solving tedious tasks in no time.
 
-### Multi language support
+### Same environment for all languages
 As a developer you write code. And you will write code in a large amount of languages. The language should not dictate what development environment to use. Every developer has their favorite editor. But every time they want to develop code in some language they get thrown in to an IDE specific to that language. A better solution would be to have the IDE support your favorite editor. In this way jumping between languages would feel a much more natural. This also introduces another requirement to OpenIDE. It needs to be a simple task to support a new language. OpenIDE supports languages through a sort of plugin based model. However since the plugin interface is dead simple you can actually write a language plugin in the same language you are trying to support.
 
 To sum this up the philosophy behind OpenIDE is: Simplicity, Flexibility and Productivity.
