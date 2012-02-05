@@ -3,3 +3,5 @@ OpenIDE is a lightweight cross platform development IDE. It aims to provide basi
 [The OpenIDE philosophy](wiki/Philosophy)
 
 [Getting Started](wiki/GetStarted)
+
+
