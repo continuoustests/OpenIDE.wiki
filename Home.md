@@ -1,5 +1,5 @@
 The OpenIDE philosophy
 
-[bleh](Philosophy)
+[bleh](Wiki/Philosophy)
 
 https://github.com/continuoustests/OpenIDENet/wiki/Philosophy
