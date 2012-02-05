@@ -8,3 +8,6 @@
 5. Go to a terminal window and write the command "oi" to see a list of available commands
 
 ### Setup wanted editors
+OpenIDE uses EditorEngine to communicate with text editors. You will find available editor plugins in the EditorEngine/plugins directory.
+
+#### Configuring vim
