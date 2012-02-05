@@ -14,3 +14,9 @@ OpenIDE.CodeEngine.exe key_path default_language list_of_languages
 3 [[Supported languages]]
 
 > A comma list of [[language plugins]] to use
+
+### Initialization
+When the code engine starts up it will fire up the tcp server to handle incoming messages from external clients. It will also do the initial queries to all [[language plugins]] fetching information like what file types are supported by the [[language plugin|language plugins]] and ask them to do a full crawl locating all known projects, files, signatures and signature references for their language.
+
+### Locating a running Code Engine
+Every running code engine will write a connection file to $TempDir/OpenIDE.CodeEngine/[pid].pid where [pid] is the applications process id. The first line of the file is the engines [[key path]] while the second line contains the port used by the code engine.
