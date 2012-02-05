@@ -23,3 +23,4 @@ Some of the commands available in oi can be executed without the editor running 
 After you have the editor running there is a few basic commands that is handy to know about. 
 
 [[Go to type]]<br>
+[[File explorer]]<br>
