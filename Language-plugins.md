@@ -11,6 +11,7 @@ Every command supported by a language should be given a definition. In this way 
 	
 	RESPONSE FORMAT:
 		// Wrapping the command name with [] means the command is optional
+		// All line breaks in this sample can be replaced with space
 		// This is the definition response for the following new commands:
 		// new file FILE_NAME
 		// new directory DIR_NAME
