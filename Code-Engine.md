@@ -24,11 +24,11 @@ Every running code engine will write a connection file to $TempDir/OpenIDE.CodeE
 ### Code Engine commands
 After locating and connecting to code engine you can start sending commands to and query it. All commands are also available through oi.
 
-gototype
+[[gototype|go to type]]
 
 > Open the type search window
 
-explore
+[[explore|file explorer]]
 
 > Open the file explorer window
 
@@ -51,3 +51,7 @@ get-signature-refs [query]
 goto-definition FILE|LINE|COLUMN
 
 > Navigates to the definition of the type at a specific position. If the language plugin handling the file (detected by the file extension of file passed to it) can locate the defined type under the cursor it will navigate to where the definition is.
+
+[[member-lookup|member lookup]] FILE|LINE|COLUMN
+
+> Lists the members from the type definition at a specific position. The member look up form has a list of members that can be used for auto completion (intellisense).
