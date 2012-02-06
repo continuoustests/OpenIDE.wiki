@@ -27,7 +27,7 @@ Every command supported by a language should be given a definition. In this way 
 		end
 
 
-**crawl-file-types**<br>
+### crawl-file-types
 Returns a list of supported file extensions. These extensions will be used to determine what files the plugin will be asked to provide [[projects|project]], [[files|file]] and [[signatures|signature]] for. The [[code engine]] will also use the list of extensions to determine what language to pick a [[code snippet]] from when using a file extension instead of language.
 
 	PARAMETER:
@@ -37,7 +37,7 @@ Returns a list of supported file extensions. These extensions will be used to de
 		.csproj|.cs
 
 
-**crawl-source**<br>
+### crawl-source
 When the [[code engine]] requests information about [[projects|project]], [[files|file]] and [[signatures|signature]] it will call the plugin with crawl-source. The parameter passed with it is the name of a file containing a file where the content is one line pr file / directory it want the plugin to crawl. When a directory is submitted it expects the directory to be crawled recursively.
 
 	PARAMETER:
@@ -56,7 +56,7 @@ When the [[code engine]] requests information about [[projects|project]], [[file
 				reference|SIGNATURE|OFFSET|LINE|COLUMN
 
 
-**signature-from-position**<br>
+### signature-from-position
 Retrieve signature defined by a location inside the code. The information is used for go to definition. When given a position it exects the file and name of the referenced signature together with the start and end of the code reference under the cursor. If nothing is returned it expects that the signature is unknown. For instance if the code under the cursor is "dor.Open();" the response might be:<br>
 /path/to/Dor.cs<br>
 Building.Dor<br>
@@ -76,7 +76,7 @@ Building.Dor<br>
 		REFERENCE_START_LINE|REFERENCE_START_COLUMN
 		REFERENCE_END_LINE|REFERENCE_END_COLUMN
 
-**members-from-signature**<br>
+### members-from-signature
 Want's the members listed for a specific signature. Often used in combination with signature-from-position by the [[code engine]]. The members returned are used among others by the member look up window (intellisense). If nothing is returned it expects that the signature is unknown.
 
 	PARAMETER:
@@ -89,7 +89,7 @@ Want's the members listed for a specific signature. Often used in combination wi
 		SomeProperty|(Int) Some number
 		Parse(string[])|(Returns string) Parses lines[[newline]]\tstring[] Lines
 
-**Commands defined by the plugin**<br>
+### Commands defined by the plugin
 Various language plugin commands. This would be any custom command defined by the plugin
 
 	PARAMETER:
