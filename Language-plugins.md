@@ -85,9 +85,9 @@ Want's the members listed for a specific signature. Often used in combination wi
 	RESPONSE FORMAT:
 		// A list if available members with descriptions
 		// One line pr member. In the description part new line
-		// is represented by [[newline]]
+		// is represented by [[[[newline]]]]
 		SomeProperty|(Int) Some number
-		Parse(string[])|(Returns string) Parses lines[[newline]]\tstring[] Lines
+		Parse(string[])|(Returns string) Parses lines[[[[newline]]]]\tstring[] Lines
 
 ### Commands defined by the plugin
 Various language plugin commands. This would be any custom command defined by the plugin
