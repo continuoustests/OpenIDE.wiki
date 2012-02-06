@@ -28,7 +28,7 @@ Every command supported by a language should be given a definition. In this way 
 
 
 ### crawl-file-types
-Returns a list of supported file extensions. These extensions will be used to determine what files the plugin will be asked to provide [[projects|project]], [[files|file]] and [[signatures|signature]] for. The [[code engine]] will also use the list of extensions to determine what language to pick a [[code snippet]] from when using a file extension instead of language.
+Returns a list of supported file extensions. These extensions will be used to determine what files the plugin will be asked to provide [[projects|project]], [[files|file]] and [[signatures|signature]] for. The [[code engine]] will also use the list of extensions to determine what language to pick a [[code snippet|code snippets]] from when using a file extension instead of language.
 
 	PARAMETER:
 		crawl-file-types
