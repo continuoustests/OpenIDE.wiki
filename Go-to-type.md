@@ -6,7 +6,8 @@ Opens the type search window.
 
 **Alternative**
 
-> Use the current editor plugin's feature for opening the type search window.
+> Send the gototype command to the [[code engine]]<br>
+Use the current editor plugin's feature for opening the type search window.
 
 **Windows features**<br>
 Search for text contained by available signatures.
