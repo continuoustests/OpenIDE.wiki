@@ -6,7 +6,8 @@ Opens the type file explorer window.
 
 **Alternative**
 
-> Use the current editor plugin's feature for opening the file explorer window.
+> Send the explore command to the [[code engine]]<br>
+Use the current editor plugin's feature for opening the file explorer window.
 
 **Window features**<br>
 Search for words contained by the file name or path.
