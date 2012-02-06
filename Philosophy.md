@@ -15,6 +15,6 @@ Developers creates small tools on a daily basis to help solve everyday problems.
 ### Same environment for all languages
 As a developer you write code. And you will write code in several languages. The language should not dictate what development environment to use. Every developer has their favorite editor. Still every time we want to develop code in some language we get thrown into an IDE specific to that language. A better solution would be to have the IDE support your favorite editor. In this way jumping between languages would feel much more natural. Also the threshold for adopting a new language would be lowered.
 
-To sum this up the philosophy behind OpenIDE is: Simplicity, Flexibility and Productivity.
+To sum up the philosophy behind OpenIDE: Simplicity, Flexibility and Productivity.
 
 PS! Simple is not easy
