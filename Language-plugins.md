@@ -54,3 +54,20 @@ When the [[code engine]] requests information about [[projects|project]], [[file
 			file|FILE-PATH [|filesearch]
 				signature|SIGNATURE|NAME|TYPE|OFFSET|LINE|COLUMN [|typesearch]
 				reference|SIGNATURE|OFFSET|LINE|COLUMN
+
+
+**signature-from-position**<br>
+Retrieve signature from a location inside code
+
+	PARAMETER:
+		signature-from-position PATH_TO_FILE|LINE|COLUMN
+	
+	RESPONSE FORMAT (fixed lines):
+		// The response have fixed lines as shown below
+		// The position is the start and end position of
+		// the reference under the position passed to it
+		// If not found return nothing
+		FILE_CONTAINING_REFERENCED_SIGNATURE
+		REFERENCED_SIGNATURE
+		REFERENCE_START_LINE|REFERENCE_START_COLUMN
+		REFERENCE_END_LINE|REFERENCE_END_COLUMN
