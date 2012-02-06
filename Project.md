@@ -1,5 +1,4 @@
-The representation of a project int the [[code engine]]
+The representation of a project int the [[code engine]]. The optional filesearch parameter is only valid when the [[language plugin|language plugins]] handles crawl-source.
 
-Format:
-
-	bleh
+	Format:
+	project|PROJECT-PATH [|filesearch]
