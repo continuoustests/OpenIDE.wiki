@@ -44,6 +44,10 @@ get-signatures [query]
 
 > Retrieves signatures based on the filter passed to it. To limit the result you can pass a query with it. The query format is type=class,name=MyCls*. Supported properties: type, file, signature, name. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-signatures type=class". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr formatted [[signature]]".
 
-get-signatures-refs [query]
+get-signature-refs [query]
 
 > Retrieves signature references based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=*.cs,signature=My.Signature. Supported properties: file,signature. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-signature-refs signature=My.Sign*". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr formatted [[signature reference]]".
+
+goto-definition FILE|LINE|COLUMN
+
+> Navigates to the definition of the type at a specific position. If the language plugin handling the file (detected by the file extension of file passed to it) can locate the defined type under the cursor it will navigate to where the definition is.
