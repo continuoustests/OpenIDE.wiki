@@ -75,3 +75,16 @@ Building.Dor<br>
 		REFERENCED_SIGNATURE
 		REFERENCE_START_LINE|REFERENCE_START_COLUMN
 		REFERENCE_END_LINE|REFERENCE_END_COLUMN
+
+**members-from-signature**<br>
+Want's the members listed for a specific signature. Often used in combination with signature-from-position by the [[code engine]]. The members returned are used among others by the member look up window (intellisense).
+
+	PARAMETER:
+		members-from-signature SIGNATURE
+	
+	RESPONSE FORMAT:
+		// A list if available members with descriptions
+		// One line pr member. In the description part new line
+		// is represented by [[newline]]
+		SomeProperty|(Int) Some number
+		Parse(string[])|(Returns string) Parses lines[[newline]]\tstring[] Lines
