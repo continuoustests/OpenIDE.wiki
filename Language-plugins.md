@@ -38,7 +38,7 @@ Returns a list of supported file extensions. These extensions will be used to de
 
 
 **crawl-source**<br>
-Crawl directories and/or files
+When the [[code engine]] requests information about [[projects|project]], [[files|file]] and [[signatures|signature]] it will call the plugin with crawl-source. The parameter passed with it is the name of a file containing a file where the content is one line pr file / directory it want the plugin to crawl. When a directory is submitted it expects the directory to be crawled recursively.
 
 	PARAMETER:
 		crawl-source PATH_TO_FILE_CONTIAINING_LINE_PR_FILE_OR_DIR_TO_CRAWL
