@@ -4,14 +4,14 @@ Getting support for programming languages is done through creating language plug
 Each language plugin needs to support a specified protocol. When the plugin is called with a specific set of parameters it needs to reply with the expected format. The required parameters are:
 
 **get-command-definitions**<br>
-Getting command definitions for this language extension
+Every command supported by a language should be given a definition. In this way it will be listed under supported commands by oi and the [[run window]] will list the command with completion help.
 
 	PARAMETER:
 		get-command-definitions
 	
 	RESPONSE FORMAT:
 		// Wrapping the command name with [] means the command is optional
-		// This is the definition response for the following commands:
+		// This is the definition response for the following new commands:
 		// new file FILE_NAME
 		// new directory DIR_NAME
 
@@ -24,3 +24,5 @@ Getting command definitions for this language extension
 							will be trimmed and new line is replaced by space" end
 			end
 		end
+
+**crawl-file-types**<br>
