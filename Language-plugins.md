@@ -57,7 +57,7 @@ When the [[code engine]] requests information about [[projects|project]], [[file
 
 
 **signature-from-position**<br>
-Retrieve signature defined by a location inside the code. The information is used for go to definition. When given a position it exects the file and name of the referenced signature together with the start and end of the code reference under the cursor. For instance if the code under the cursor is "dor.Open();" the response might be:<br>
+Retrieve signature defined by a location inside the code. The information is used for go to definition. When given a position it exects the file and name of the referenced signature together with the start and end of the code reference under the cursor. If nothing is returned it expects that the signature is unknown. For instance if the code under the cursor is "dor.Open();" the response might be:<br>
 /path/to/Dor.cs<br>
 Building.Dor<br>
 1|0<br>
@@ -77,7 +77,7 @@ Building.Dor<br>
 		REFERENCE_END_LINE|REFERENCE_END_COLUMN
 
 **members-from-signature**<br>
-Want's the members listed for a specific signature. Often used in combination with signature-from-position by the [[code engine]]. The members returned are used among others by the member look up window (intellisense).
+Want's the members listed for a specific signature. Often used in combination with signature-from-position by the [[code engine]]. The members returned are used among others by the member look up window (intellisense). If nothing is returned it expects that the signature is unknown.
 
 	PARAMETER:
 		members-from-signature SIGNATURE
@@ -88,3 +88,20 @@ Want's the members listed for a specific signature. Often used in combination wi
 		// is represented by [[newline]]
 		SomeProperty|(Int) Some number
 		Parse(string[])|(Returns string) Parses lines[[newline]]\tstring[] Lines
+
+**Commands defined by the plugin**<br>
+Various language plugin commands. This would be any custom command defined by the plugin
+
+	PARAMETER:
+		Whatever specified in command definitions
+	
+	RESPONSE FORMAT:
+		// Whatever supported oi commands you want executed
+		// The error and comment general output commands are also supported
+		// To report an error: error|ERROR_DESCRIPTION
+		// To report print a comment: comment|COMMENT
+		// Below is a simple sample
+
+		comment|File /home/me/myfile created
+		editor goto /home/me/myfile|3|18
+		editor setfocus
