@@ -26,6 +26,7 @@ Every command supported by a language should be given a definition. In this way 
 			end
 		end
 
+
 **crawl-file-types**<br>
 Returns a list of supported file extensions. These extensions will be used to determine what files the plugin will be asked to provide [[projects|project]], [[files|file]] and [[signatures|signature]] for. The [[code engine]] will also use the list of extensions to determine what language to pick a [[code snippet]] from when using a file extension instead of language.
 
@@ -34,3 +35,22 @@ Returns a list of supported file extensions. These extensions will be used to de
 	
 	RESPONSE FORMAT:
 		.csproj|.cs
+
+
+**crawl-source**<br>
+Crawl directories and/or files
+
+	PARAMETER:
+		crawl-source PATH_TO_FILE_CONTIAINING_LINE_PR_FILE_OR_DIR_TO_CRAWL
+	
+	RESPONSE FORMAT:
+		// Project is optional. Other than that the hierarchy is as follows
+		// Indentation is only to show hierarchy not required in output
+		// Arguments in [] are optional
+		//	typesearch => Is searchable under typesearch
+		//	filesearch => Is searchable under file browse list
+
+		[project|PROJECT-PATH [|filesearch]]
+			file|FILE-PATH [|filesearch]
+				signature|SIGNATURE|NAME|TYPE|OFFSET|LINE|COLUMN [|typesearch]
+				reference|SIGNATURE|OFFSET|LINE|COLUMN
