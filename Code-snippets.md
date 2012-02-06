@@ -6,3 +6,6 @@ Through [[oi]] there is a command for creating code snippets. Snippets are locat
 Command
 
 > oi snippet-create LANGUAGE SNIPPET_NAME
+
+### Complete snippet
+To use a code snippet use the complete command that will launch the [[snippet window]]. The [[snippet window]] contains a text box for putting in replacement text for the placeholders and a window showing the completed snippet. Each replacement is written as a word separated by spaces. If the replacement contains a space use quotes around that string.
