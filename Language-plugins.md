@@ -28,7 +28,7 @@ Every command supported by a language should be given a definition. In this way 
 
 **crawl-file-types**<br>
 Suppoerted file extensions. This determintes what files will be sent over for change tracking
-	PARAMETER
+	PARAMETER:
 		crawl-file-types
 	
 	RESPONSE FORMAT:
