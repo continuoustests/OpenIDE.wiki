@@ -3,7 +3,7 @@ Getting support for programming languages is done through creating language plug
 ### Plugin interface
 Each language plugin needs to support a specified protocol. When the plugin is called with a specific set of parameters it needs to reply with the expected format. The required parameters are:
 
-**get-command-definitions**
+**get-command-definitions**<br>
 Getting command definitions for this language extension
 	PARAMETER:
 		get-command-definitions
