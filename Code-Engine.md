@@ -34,8 +34,16 @@ explore
 
 get-projects [query]
 
-> Retrieves projects based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=MyProj*. Supported properties: file. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-projects file=/path/to/MyFile.cs". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr project".
+> Retrieves projects based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=MyProj*. Supported properties: file. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-projects file=/path/to/MyFile.cs". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr [[project]]".
 
 get-files [query]
 
-> Retrieves files based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=*.cs. Supported properties: project,file. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-files file=/path/to/MyFile.cs". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr file".
+> Retrieves files based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=*.cs. Supported properties: project,file. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-files file=/path/to/MyFile.cs". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr [[file]]".
+
+get-signatures [query]
+
+> Retrieves signatures based on the filter passed to it. To limit the result you can pass a query with it. The query format is type=class,name=MyCls*. Supported properties: type, file, signature, name. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-signatures type=class". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr formatted [[signature]]".
+
+get-signatures-refs [query]
+
+> Retrieves signature references based on the filter passed to it. To limit the result you can pass a query with it. The query format is file=*.cs,signature=My.Signature. Supported properties: file,signature. As this is a query you will have to submit a correlation id with it so that you can identify the reply. The command format is "correlationID=MyCorrelationID|get-signature-refs signature=My.Sign*". The reply format is "correlationID=MyCorrelationID|Followed by a string containing one line pr formatted [[signature reference]]".
