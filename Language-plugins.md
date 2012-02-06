@@ -1,9 +1,9 @@
 Getting support for programming languages is done through creating language plugins. To be able to having language plugins written in it's native language the plugin interface goes through standard output. In this way any executable or script can act as a language plugin. Language plugins lives in the Languages folder in OpenIDE's root. Each plugin has a single executable file in that folder and all other needed files are placed in a folder in the Languages folder with the same name as the plugin.
 
-### Plugin interface
+## Plugin interface
 Each language plugin needs to support a specified protocol. When the plugin is called with a specific set of parameters it needs to reply with the expected format. The required parameters are:
 
-**get-command-definitions**<br>
+### get-command-definitions
 Every command supported by a language should be given a definition. In this way it will be listed under supported commands by oi and the [[run window]] will list the command with completion help.
 
 	PARAMETER:
