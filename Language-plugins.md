@@ -59,8 +59,8 @@ When the [[code engine]] requests information about [[projects|project]], [[file
 **signature-from-position**<br>
 Retrieve signature defined by a location inside the code. The information is used for go to definition. When given a position it exects the file and name of the referenced signature together with the start and end of the code reference under the cursor. For instance if the code under the cursor is "dor.Open();" the response might be:<br>
 /path/to/Dor.cs<br>
-Building.Dor
-1|0
+Building.Dor<br>
+1|0<br>
 1|3
 
 	PARAMETER:
