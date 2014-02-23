@@ -1,4 +1,4 @@
-### Let OpenIDE know where Sublime is
+### Path to executable
 The easiest way let OpenIDE know where the sublime executable is located is to set it up through configuration. To add it to the global config run "oi config editor.sublime.executable=/path/to/executable -g".
 
 ### Installing the plugin
