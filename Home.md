@@ -1,11 +1,5 @@
-OpenIDE is a lightweight cross platform development IDE. It aims to provide basic IDE features around your favorite text editor. The project consists of the program oi which ties the system together. Through oi (OpenIDE) you can fire off commands that will be handled by one of OpenIDE's sub systems. OpenIDE consists of a few smaller sub systems that together forms the features of OpenIDE.
+OpenIDE is a lightweight cross platform software development tool. It aims to provide basic language tooling around your favorite text editor. For the user it enables the ability to easily extend it as a project DSL by adding commands and taking advantage of it's event driven extensions.
 
->[[Editor Engine]]<br>
-.|.....|<br>
-[[oi]] ...| -> [[Language Plugins]]<br>
-.|.....|........|<br>
-[[Code Engine]]
-              
 ### Documentation
 
 [The OpenIDE philosophy](wiki/Philosophy)
