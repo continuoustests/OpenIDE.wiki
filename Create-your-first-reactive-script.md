@@ -25,7 +25,7 @@ if __name__ == "__main__":
 	main(sys.argv)
 ```
 
-First off the script will be called with reactive-script-reacts-to. The script will then respond with event patterns it reacts to. Supported wildcards are *.
+First off the script will be called with reactive-script-reacts-to. The script will then respond with event patterns it reacts to. Supported wildcards are *. Let's modify the script to react to new and  changed files and just print some script output. First off when working with reactive scripts it's convenient to listen to it's output through the event listener. To start listening run `oi event-listener "rscript-hello-filechange*"`. Now update the script and start changing some files.
 
 ```
 #!/usr/bin/env python
