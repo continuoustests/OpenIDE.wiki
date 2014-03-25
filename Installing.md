@@ -5,6 +5,8 @@ Requirements:
 * .Net/Mono runtime
 * Python
 
+(installing wmctrl on linux and osx gives improved window focus handling)
+
 ### Installation
 1. Clone this OpenIDE.binaries repository (https://github.com/continuoustests/OpenIDE.binaries.git)
 2. Add the repository path to the $PATH environment variable
