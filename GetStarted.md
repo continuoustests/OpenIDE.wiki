@@ -22,3 +22,6 @@ OpenIDE ships with basic package management. Out of the box it comes with a smal
 In the previous paragraph we looked at installing the C# language plugin package. The language plugins will crawl files when changed and provides the environment with type info we can use to for instance provide type search. To start using a language plugin you will have to enable it. When initializing a configuration point you can specify one or more languages to enable like `oi init C#`. This will enable the language plugin and set it as the default language. If in an already initialized configuration point you can run `oi conf enabled.languages+=C#` and `oi conf default.language=C#`.
 
 For type search use the configured editor key bindings to launch the type search window. It can also be launched from he console by using the `oi codemodel gototype` command. Most languages will ship with bundled commands to facilitate basic tasks. For instance the C# plugin has commands for creating project files, adding files and referencing projects and assemblies.
+
+
+This is the absolute basics of OpenIDE. To start getting value out of it move on to the script and reactive script part. That's where it's starting to get real fun.
