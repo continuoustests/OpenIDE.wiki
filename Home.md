@@ -5,7 +5,7 @@ OpenIDE is a lightweight cross platform software development tool. It aims to pr
 * [The OpenIDE philosophy](wiki/Philosophy)
 * [Installing](wiki/Installing)
 * [Getting started](wiki/GetStarted)
-* [Create your first script](wiki/CreateYourFirstScript)
-* [Create your first reactive script](wiki/CreateYourFirstReactiveScript)
+* [Create your first script](wiki/Create your first script)
+* [Create your first reactive script](wiki/Create your first reactive script)
 
 
