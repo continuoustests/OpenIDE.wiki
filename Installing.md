@@ -10,7 +10,8 @@ Requirements:
 ### Installation
 1. Clone this OpenIDE.binaries repository (https://github.com/continuoustests/OpenIDE.binaries.git)
 2. Add the repository path to the $PATH environment variable
-3. Go to a terminal window and write the command "oi help" to see a list of available commands
+3. On osx run `oi conf interpreter.exe=/path/to/mono -g` to have .exe files handled by mono
+4. Go to a terminal window and write the command "oi help" to see a list of available commands
 
 ### Setting up your editor
 To have OpenIDE integrated to your editor go through the setup for you particular editor:
