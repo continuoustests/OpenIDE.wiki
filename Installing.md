@@ -8,7 +8,7 @@ Requirements:
 (installing wmctrl on linux and osx gives improved window focus handling)
 
 ### Installation
-You can either go with the binary releases directly or you can [[build it from source]]
+You can either go with the binary releases directly or you can [[build it from source|Building-OpenIDE-from-source]]
 
 Installing binaries
 1. Clone this OpenIDE.binaries repository (https://github.com/continuoustests/OpenIDE.binaries.git)
