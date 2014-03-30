@@ -8,6 +8,7 @@ Requirements:
 (installing wmctrl on linux and osx gives improved window focus handling)
 
 ### Installation
+You can either go with the binary releases directly or you can [[build it from source]]
 1. Clone this OpenIDE.binaries repository (https://github.com/continuoustests/OpenIDE.binaries.git)
 2. Add the repository path to the $PATH environment variable
 3. On osx run `oi conf interpreter.exe=/path/to/mono -g` to have .exe files handled by mono
