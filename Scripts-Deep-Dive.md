@@ -72,3 +72,24 @@ Any type of special formatting/command/request is done using the | delimiter ins
 * `request|editor get-caret` Runs a request where result is printed to stdin
     * end-of-conversation is printed to stdin when command has completed
     * editor, codemodel and languages are supported for request
+* `command-builtin|command arguments..` Forces running a built-in command even though overridden
+* `command-language|command arguments...` Forces running language command even though overridden
+* `command-languagescript|cmd args...` Forces running language script even though overridden
+* `command-script|cmd args...` Forces running script even though overridden
+* `command-original|cmd args...` Runs the command that the given command overrides
+
+When writing scripts you can use the run on save feature to get instant feedback. Run the `oi script repl SCRIPT_NAME [ARG1] [ARG2]...`. Every time you make a change to the script it will run the script with passed arguments and print the output.
+
+### Overriding commands
+As most commands in OpenIDE are positional like `oi conf read SETTING_NAME` and `oi package install PACKAGE` this means we end up with a hierarchy of commands. So what if we wanted to add a new option to the C# create command. So for instance for creating a console application you can run `oi C# create console MyConsoleProject`. If we decided to add a definition for C# like `My script|C#|"My thins" ...... end` we end up overriding the entire C# command hierarchy. We could do that and then use `command-builtin|C# ....` to run the original one but what we'd rather do is this:
+
+```
+Creates a Nancy web project|
+[[C#]]|""
+    [[create]]|""
+        web-project|"Creates a Nancy web project"
+            PATH|"Relative path to create project at" end
+        end
+    end
+end
+```
