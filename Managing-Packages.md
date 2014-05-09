@@ -16,3 +16,11 @@ By default if you cloned the binaries repository there is a package source alrea
 **Managing package sources**
 
 To get a updated list of package from the package source run the `oi package src update SOURCE_NAME` command or again drop SOURCE_NAME to update all sources. To remove a package source use the `oi package src rm SOURCE_NAME` command.
+
+**Creating package sources**
+
+To easier create package source install the sources package by running `oi package install sources -g`. The sources package adds a sources command and overrides the default package build command. The build override will after any package is built to the default package directory also update any package source definition in that folder.
+
+You can create a package source by going to the folder containing the packages and then running `oi sources create NAME`. This creates a NAME.sources file in that folder listing contained packages. After creating a package source you will have to go in and change the `"origin": "/some/path/NAME.source"` attribute in the package source file. Set the origin attribute should be set to the path/url where the source is supposed to be hosted.
+
+Whenever packages are updated in the sources directory just run the `oi sources update NAME` to update the sources file.
