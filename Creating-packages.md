@@ -38,3 +38,6 @@ Packages has an options to verifying the environment it's installing in into bef
 ### Upgrading when updating a package
 Like when verifying a package for install there is a way to handle package upgrades. Create a runable file at the same level as package.json with the name oi-package-update with any extension. This script will be called once before update with the argument `before-update` and then when update is done with `after-update`. This gives the script the possibility to upgrade it's data.
 When updating a script any information inside the folders called rscripts,scripts,snippets,preserved-data are preserved between updates. Any other information will be deleted.
+
+### Building your package
+To build you package simply use the `oi package build myscript /place/it/here`. This will build the package and create a myscript.oipkg file in the specified directory if your package id is myscript. Instead of always having to specify the path in where to place the built package you can set the default.package.destination setting with `oi conf default.package.destination=/build/to/here -g`. Now you can run `oi package build myscript` and it will end up in that directory.
