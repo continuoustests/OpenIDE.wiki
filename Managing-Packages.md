@@ -15,7 +15,7 @@ By default if you cloned the binaries repository there is a package source alrea
 
 **Managing package sources**
 
-To get a updated list of package from the package source run the `oi package src update SOURCE_NAME` command or again drop SOURCE_NAME to update all sources. To remove a package source use the `oi package src rm SOURCE_NAME` command.
+To get an updated list of package from the package source run the `oi package src update SOURCE_NAME` command or again drop SOURCE_NAME to update all sources. To remove a package source use the `oi package src rm SOURCE_NAME` command.
 
 **Creating package sources**
 
