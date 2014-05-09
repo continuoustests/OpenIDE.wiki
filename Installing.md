@@ -4,6 +4,7 @@ As OpenIDE is built on Microsofts .Net platform  you need to have either Microso
 Requirements:
 * .Net/Mono runtime
 * Python
+* On OSX => X11
 
 (installing wmctrl on linux and osx gives improved window focus handling)
 
