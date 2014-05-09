@@ -13,6 +13,9 @@ command: Name of the command in this package
 name: Name of the package
 description: Package description
 
+### Configuration prefixes
+The configuration prefix is not used when uninstalling the package. If you want config options created on install and removed on uninstall use the post install and post uninstall actions.
+
 ### Dependencies
 You can specify packages that this package depends on. These packages will be installed when installing this package. For each dependency you must add the package identifier and what versions of the package is supported.
 
