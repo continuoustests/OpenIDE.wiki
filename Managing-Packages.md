@@ -10,7 +10,9 @@ A package source is a repository of packages. Creating stable package sources ar
 The possibility to add multiple sources with conflicting packages is there and if you know what you're doing just go ahead.
 
 **Adding package sources**
+
 By default if you cloned the binaries repository there is a package source already added. This is the default package repository containing some various generic packages and language plugins. To list added package sources run the `oi package src` command. If you look at the .source files it outputs you will see that this is a json with available packages. To add another package source run the `oi package src add NAME PATH_TO_SOURCE_FILE` command. There is also a configuration options to prioritize package sources. Set the `oi conf oi.source.prioritization=local,someothersource,openide` setting to let OpenIDE know in which order it should look for packages in sources. To list all packages available for a package source use the `oi package src list SOURCE_NAME` command or drop SOURCE_NAME to list packages for all sources.
 
 **Managing package sources**
+
 To get a updated list of package from the package source run the `oi package src update SOURCE_NAME` command or again drop SOURCE_NAME to update all sources. To remove a package source use the `oi package src rm SOURCE_NAME` command.
