@@ -93,3 +93,18 @@ Creates a Nancy web project|
     end
 end
 ```
+
+Now we are able to run the command with `oi C# create web-project src/TestProj`. If there was already a command in there at `C# create` with the name web-project it would be overridden by this command. When overriding command the configuration points and profiles play an important role. The priority of commands are as follows:
+
+1. Scripts active profile
+2. Language scripts active profile
+3. Language commands active profile
+4. Scripts default profile
+5. Language scripts default profile
+6. Language commands default profile
+7. Scripts active global profile
+8. Language scripts active global profile
+9. Language commands active global profile
+10. Scripts default global profile
+11. Language scripts default global profile
+12. Language commands default global profile
