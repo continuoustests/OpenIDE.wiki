@@ -61,4 +61,14 @@ end
 ```
 
 ### Running the script
-When running a script OpenIDE will pass to it `TOKEN_PATH GLOBAL_PROFILE_NAME LOCAL_PROFILE_NAME CMD_ARG1 CMD_ARG2 CMD_ARG3...`.
+When running a script OpenIDE will pass to it `TOKEN_PATH GLOBAL_PROFILE_NAME LOCAL_PROFILE_NAME CMD_ARG1 CMD_ARG2 CMD_ARG3...`. Inside the script anything that is written to stdout will be written out to the terminal by OpenIDE when calling the script. Stdin is also forwarded to support scripts getting user input.
+
+Any type of special formatting/command/request is done using the | delimiter inside of a script. Supported are:
+
+* `warning|some text` Outputs warning text
+* `error|some text` Outputs error text
+* `command|editor goto /my/file.txt|10|5` Runs an OpenIDE command.
+    * end-of-command is printed to stdin when command has completed
+* `request|editor get-caret` Runs a request where result is printed to stdin
+    * end-of-conversation is printed to stdin when command has completed
+    * editor, codemodel and languages are supported for request
