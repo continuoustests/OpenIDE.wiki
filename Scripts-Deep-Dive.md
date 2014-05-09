@@ -108,3 +108,5 @@ Now we are able to run the command with `oi C# create web-project src/TestProj`.
 10. Scripts default global profile
 11. Language scripts default global profile
 12. Language commands default global profile
+
+So let's say that we are not happy with the default behavior of the init command. In the package repository there is an init script overrides init to also create a sublime project and create and load a profile. If you want to take a look at the script run `oi package install init-sublime` and then `oi script edit init`. You will see that the script uses `command-builtinn|init args..` to run the original init command. It waits for `end-of-command` before it runs the commands for creating profile, config setup and so on.
