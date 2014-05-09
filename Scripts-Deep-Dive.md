@@ -67,6 +67,7 @@ Any type of special formatting/command/request is done using the | delimiter ins
 
 * `warning|some text` Outputs warning text
 * `error|some text` Outputs error text
+* `event|some event` Publishes an event
 * `command|editor goto /my/file.txt|10|5` Runs an OpenIDE command.
     * end-of-command is printed to stdin when command has completed
 * `request|editor get-caret` Runs a request where result is printed to stdin
