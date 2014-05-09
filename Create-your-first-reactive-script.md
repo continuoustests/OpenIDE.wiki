@@ -38,7 +38,7 @@ def main(argv):
             print("'codemodel' 'raw-filesystem-change-filechanged' *")
             return
 
-    print "Changed file: " + argv[1][44:] + "\n"
+    print("Changed file: " + argv[1][49:-1])
 
 if __name__ == "__main__":
     main(sys.argv)
