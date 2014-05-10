@@ -1,4 +1,4 @@
-To be able to extend a script without actually having to make changes to it directly we have the opportunity to add sub commands through new scripts. Let's say we want the `oi environment` command as is but we want to add an option to restart a running environment by adding a `oi environment restart` command. We do that by specifying the 
+To be able to extend a script without actually having to make changes to it directly we have the opportunity to add sub commands through new scripts. Let's say we want the `oi environment` command as is but we want to add an option to restart a running environment by adding a `oi environment restart` command. We do that by specifying the parts to override using double square braces. After adding this script we can see that the `oi help environment` command lists restart as a valid argument.
 > This sample is in python as I enjoy using python. You can use any language you want
 
 ```python
