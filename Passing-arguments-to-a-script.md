@@ -1,7 +1,7 @@
 Most commands will want some type of arguments passed to it. When the script is run the first three arguments are the location where the script is run, name of the global profile and name of the local profile.
 > This sample is in python as I enjoy using python. You can use any language you want
 
-```
+```python
 #!/usr/bin/env python
 import sys
 
