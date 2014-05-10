@@ -6,3 +6,4 @@ These are some code samples on using features in scripts, rscripts  and language
 * [Run a command from within a script](Run-a-command-from-within-a-script)
 * [Grab output from commands inside a script](Grab-output-from-commands-inside-a-script)
 * [Overriding a command](Overriding-a-command)
+    * [Extending a command](Extending-a-command)
