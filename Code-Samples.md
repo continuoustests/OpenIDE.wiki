@@ -1,4 +1,4 @@
-These are some code samples on using features in scripts, rscripts  and languages.
+These are some code samples on using features in scripts, rscripts  and languages. All code samples can be found in the [https://github.com/continuoustests/OpenIDE.CodeSamples](https://github.com/continuoustests/OpenIDE.CodeSamples) repository.
 
 
 * [Printing output, warnings and errors from a script](Printing-output,-warnings-and-errors-from-a-script)
