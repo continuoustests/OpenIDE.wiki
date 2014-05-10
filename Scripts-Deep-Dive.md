@@ -112,5 +112,8 @@ Now we are able to run the command with `oi C# create web-project src/TestProj`.
 
 So let's say that we are not happy with the default behavior of the init command. In the package repository there is an init script overrides init to also create a sublime project and create and load a profile. If you want to take a look at the script run `oi package install init-sublime` and then `oi script edit init`. You will see that the script uses `command-builtinn|init args..` to run the original init command. It waits for `end-of-command` before it runs the commands for creating profile, config setup and so on.
 
+### Folder structure
+All extensions are allowed to have one file in the actual script folder and then whatever files it wants inside a folder called SCRIPT_NAME-files at the same place. If made in to a package any files you want to survive upgrades must be placed inside a `SCRIPT_NAME-files/preserved-data` folder.
+
 ### Configuration options
 Any extension is free to have it's own configuration settings. All configuration settings are exposed through the `oi conf list` command which prints all available configuration options. To have your scripts configuration options show up there create a folder called myscript-files where the myscript.py file is located and place a file called myscript.oicfgoptions in it. The format of the file is one configuration option per line and the option format is `myscript.some.config.option|This is the option description`.
