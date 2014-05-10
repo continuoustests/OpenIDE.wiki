@@ -23,6 +23,7 @@ def print_definitions():
     print("Reads configuration and prints value")
 
 def run_command(run_location, global_profile, local_profile, args):
+    # Runs oi config command and grabs output. If nothing returned prints error
     lines = run_process(["oi","conf","read","read-configuration.test"])
     if len(lines) != 1:
         print("error|Could not find a config entry for read-configuration.test")
