@@ -11,5 +11,6 @@ OpenIDE is a lightweight cross platform software development tool. It aims to pr
 * [Reactive scripts deep dive](wiki/Reactive-Scripts-Deep-Dive)
 * [Creating packages](Creating-packages)
 * [Managing packages](Managing-Packages)
+* [Code samples](Code-Samples)
 
 
