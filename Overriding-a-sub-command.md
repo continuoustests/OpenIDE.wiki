@@ -6,7 +6,7 @@ Just like overriding 1st position command overriding sub commands without having
 import os, sys
 
 def print_definitions():
-    print("Overrides environment details to when no key path is specified it uses current|")
+    print("Overrides environment details. Uses current when KEY is not specified|")
     print("[[environment]]|\"\"")
     print("  details|\"Displays details about a running environment\"")
     print("    [KEY]|\"The environment key path. Default current\" end ")
