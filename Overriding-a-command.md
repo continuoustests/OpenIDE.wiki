@@ -1,6 +1,6 @@
 Some times you might not be happy with the original behavior of a command. Let's say that the original touch feature is something you want to alter. The default behavior is running `oi touch somefile.sh` to create a file called somefile.sh and open it in the editor. We can either completely replace the command or we can extend it with new features. Since we are dealing with a 1st position command we need to create a script with the exact same name. To create the script simply run `oi script new touch.py` and enter the code below.
 
-The feature we are looking to implement here is that when we run touch on a file with the .py or .sh file extension we want to add a interpreter header to the file. We start out with running the `command-builtint|` to run the touch command built into OpenIDE first. This will create the file and open it in the editor. Next we figure out the file path to the newly created file and pass on a command to the editor inserting the header text.
+The feature we are looking to implement here is that when we run touch on a file with the .py or .sh file extension we want to add an interpreter header to the file. We start out with running the `command-builtint|` to run the touch command built into OpenIDE first. This will create the file and open it in the editor. Next we figure out the file path to the newly created file and pass on a command to the editor inserting the header text.
 > This sample is in python as I enjoy using python. You can use any language you want
 
 ```python
