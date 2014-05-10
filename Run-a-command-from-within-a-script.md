@@ -1,5 +1,6 @@
 Often we want to run other OpenIDE commands from a script. In this script we will run the editor goto command to open a file in the editor. In this script we wait for the command to finish while it's ok to not to wait if you are with it running asynchronously.
 > This sample is in python as I enjoy using python. You can use any language you want
+
 ```python
 #!/usr/bin/env python
 import sys
