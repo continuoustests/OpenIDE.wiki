@@ -50,7 +50,7 @@ def run_command(run_location, global_profile, local_profile, args):
     header = header_from_extension(file_extension)
     if header == None:
         return
-    # Insert the hading into the first line and first column of the 
+    # Insert the heading into the first line and first column of the 
     # newly created file in the editor
     write("command|editor insert \""+header+"\" \""+filepath+"|1|1\"")
 
