@@ -45,7 +45,7 @@ Other than printing raw output you reactive scripts handles the following featur
     * editor, codemodel and languages are supported for request
 
 ### Folder structure
-All extensions are allowed to have one file in the actual script folder and then whatever files it wants inside a folder called SCRIPT_NAME-files at the same place. If made in to a package any files you want to survive upgrades must be placed inside a `SCRIPT_NAME-files/preserved-data` folder.
+All extensions are allowed to have one file in the actual script folder and then whatever files it wants inside a folder called SCRIPT_NAME-files at the same place. If made in to a package any files you want to survive upgrades must be placed inside a `SCRIPT_NAME-files/preserved-data` folder. Any type of state that the script might have must be placed in a `SCRIPT_NAME-files/state` folder to not cause constant rebuilds of command definitions.
 
 ### Configuration options
 Any extension is free to have it's own configuration settings. All configuration settings are exposed through the `oi conf list` command which prints all available configuration options. To have your rscript configuration options show up there create a folder called myscript-files where the myscript.py file is located and place a file called myscript.oicfgoptions in it. The format of the file is one configuration option per line and the option format is `myscript.some.config.option|This is the option description`.
