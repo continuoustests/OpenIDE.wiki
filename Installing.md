@@ -18,6 +18,24 @@ You can either [[build it from source|Building-OpenIDE-from-source]] or you can 
     * run `oi conf oi.fallbackmode=disabled -g` to remove fallback X11 stuff
 4. Go to a terminal window and write the command "oi help" to see a list of available commands
 
+### Setting up bash completion
+Create file name oi in /etc/bash_completion.d with the following contents:
+_oi()
+{
+    local cur prev opts word words
+    COMPREPLY=()
+        words="${COMP_WORDS[@]:1}"
+    cur="${COMP_WORDS[COMP_CWORD]}"
+    prev="${COMP_WORDS[COMP_CWORD-1]}"
+    opts=$(oi get-commands ${words})
+
+        if [[ "${opts}" != "" ]] ; then
+                COMPREPLY=( $(compgen -W "${opts}" -- ${cur}) )
+                return 0
+        fi
+}
+complete -F _oi -o default oi
+
 ### Setting up your editor
 To have OpenIDE integrated to your editor go through the setup for you particular editor:
 * [[Sublime]]
