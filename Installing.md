@@ -19,7 +19,8 @@ You can either [[build it from source|Building-OpenIDE-from-source]] or you can 
 4. Go to a terminal window and write the command "oi help" to see a list of available commands
 
 ### Setting up bash completion
-Create file name oi in /etc/bash_completion.d with the following contents:
+Create file name oi in /etc/bash_completion.d with the following contents
+
 _oi()
 {
     local cur prev opts word words
