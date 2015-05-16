@@ -37,6 +37,13 @@ _oi()
 }
 complete -F _oi -o default oi
 ```
+If you are using zsh put this in your .zshrc:
+```
+autoload bashcompinit
+bashcompinit
+source /etc/bash_completion.d/oi
+```
+
 
 ### Setting up your editor
 To have OpenIDE integrated to your editor go through the setup for you particular editor:
